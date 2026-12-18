@@ -19,3 +19,12 @@ test('rejects an unsupported status', () => {
   const result = validateApplication({ company: 'Acme', role: 'Developer', status: 'Selected' });
   assert.ok(result.errors.status);
 });
+test('rejects an invalid contact email', () => {
+  const result = validateApplication({
+    company: 'Acme',
+    role: 'Developer',
+    contactEmail: 'invalid-email'
+  });
+
+  assert.ok(result.errors.contactEmail);
+});

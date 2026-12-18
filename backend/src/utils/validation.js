@@ -9,7 +9,9 @@ export function validateApplication(input) {
   if (input.status !== undefined && !STATUSES.includes(input.status)) {
     errors.status = `Status must be one of: ${STATUSES.join(', ')}.`;
   }
-  if (input.email && !/^\S+@\S+\.\S+$/.test(input.email)) errors.email = 'Enter a valid email address.';
+ if (input.contactEmail && !/^\S+@\S+\.\S+$/.test(input.contactEmail)) {
+  errors.contactEmail = 'Enter a valid email address.';
+}
   if (input.appliedDate && Number.isNaN(Date.parse(input.appliedDate))) errors.appliedDate = 'Enter a valid date.';
   return { errors, value: { ...input, company, role } };
 }
