@@ -113,11 +113,11 @@ Fill in this evidence table with the date, prompt, suggestion, your verification
 
 | Activity | Code0 prompt and assistance | What I independently verified | Final outcome |
 |---|---|---|---|
-| 1 | To be completed | To be completed | To be completed |
-| 2 | To be completed | To be completed | To be completed |
-| 3 | To be completed | To be completed | To be completed |
-| 4 (optional) | To be completed | To be completed | To be completed |
-| 5 (optional) | To be completed | To be completed | To be completed |
+| 1 | API structure | Reviewed Express routes,controllers and Mangoose model flow | Inspected route and controller code | API structure understood
+| 2 | Form validation | Reviewed required fields and email validation | Added contactEmail validation and test | Validation test passed
+| 3 | API error handling | Reviewed API error-handling recommendations | Existing validation tests passed; manual API error cases not yet verified | Partially verified
+| 4 | React component | Reviewed ApplicationForm.jsx | Frontend production build completed successfully | Build successful
+| 5 | Workflow testing | Reviewed create,edit,search,filter and delete test cases | Manually verified dashboard,filtering and persistence | Verified workflows
 
 ## Screenshots / demonstration
 Capture screenshots after running the app locally. Recommended evidence: (1) dashboard with sample applications, (2) add/edit form, (3) filtered results, and (4) successful validation/error handling. Add the images here or include a short screen-recording link in your submission.
